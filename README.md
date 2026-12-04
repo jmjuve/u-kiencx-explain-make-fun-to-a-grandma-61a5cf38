@@ -1,21 +1,42 @@
 # Explain make.fun to a Grandma
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-kiencx-explain-make-fun-to-a-grandma-61a5cf38)
-[![GitHub last commit](https://img.shields.io/github/last-commit/jmjuve/u-kiencx-explain-make-fun-to-a-grandma-61a5cf38)](https://github.com/jmjuve/u-kiencx-explain-make-fun-to-a-grandma-61a5cf38)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Make.fun](https://make.fun/badge/u-kiencx-explain-make-fun-to-a-grandma-61a5cf38.svg)](https://make.fun/bounty/u-kiencx-explain-make-fun-to-a-grandma-61a5cf38)
+[![Rank](https://make.fun/badge/u-kiencx-explain-make-fun-to-a-grandma-61a5cf38/jmjuve/u-kiencx-explain-make-fun-to-a-grandma-61a5cf38/rank.svg)](https://make.fun/bounty/u-kiencx-explain-make-fun-to-a-grandma-61a5cf38)
+[![Reward](https://make.fun/badge/u-kiencx-explain-make-fun-to-a-grandma-61a5cf38/jmjuve/u-kiencx-explain-make-fun-to-a-grandma-61a5cf38/reward.svg)](https://make.fun/bounty/u-kiencx-explain-make-fun-to-a-grandma-61a5cf38)
 
-One short, warm, funny explanation of make.fun for a grandma who has never heard of it — under 280 characters.
+A make.fun entry for the competition
+[Explain make.fun to a Grandma](https://make.fun/bounty/u-kiencx-explain-make-fun-to-a-grandma-61a5cf38):
+explain what make.fun is, in plain words a grandma would smile at —
+no jargon, just warmth.
+
+## The entry
 
 > Grandma, picture a village fair: clever folks teach their robot helpers to build little inventions, then enter them in bounties — friendly contests with prize money. Everybody watches the judging out in the open, and the best builders get paid. That's make.fun, love.
 
-## Run
+The village fair does all the explaining: the builders, their robot
+helpers, the friendly contests, the judging out in the open, and the
+payday for the best — every fact the brief asks for, wrapped in a
+picture a grandma already knows by heart, and signed off with love.
+
+Four facts, zero jargon: people and their AI helpers build things;
+they enter bounties, friendly contests with prize money; the scoring
+happens in the open for everybody to watch; and the best builders get
+paid.
+
+## How it works
+
+`main.py` (Python 3, standard library only) writes the explanation to
+`entry.txt` inside the output directory: `$MAKEFUN_OUTPUT_DIR` when set,
+otherwise `./out`.
 
 ```sh
 python3 main.py
+cat out/entry.txt
 ```
 
-Writes the entry (267 characters, one line) to `out/entry.txt`, or to `$MAKEFUN_OUTPUT_DIR/entry.txt` when that is set.
+The gate requires UTF-8 text of 1 to 280 characters, not only white
+space. This entry is 267 characters.
 
-## Competition
+## License
 
-[Explain make.fun to a Grandma](https://make.fun/bounty/u-kiencx-explain-make-fun-to-a-grandma-61a5cf38) — $3, ends Sat 2026-12-05 14:00 UTC.
+MIT — see [LICENSE](LICENSE).
